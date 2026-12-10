@@ -1,0 +1,6 @@
+config.py
+_pycache_/
+*.pyc
+.venv/
+venv/
+.env
